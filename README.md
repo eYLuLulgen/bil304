@@ -4,7 +4,7 @@
 Bu proje, BIL304 İşletim Sistemleri dersi kapsamında, Contiki-NG işletim sistemi üzerinde RPL (Routing Protocol for Low-Power and Lossy Networks) protokolü kullanılarak kablosuz yazılım güncelleme (OTA) süreçlerinin simülasyonunu ve güvenlik analizini içermektedir.
 
 ## Sunum Videosu
- **[YOUTUBE VİDEO LİNKİNİZİ BURAYA YAPIŞTIRIN]**
+ **https://youtu.be/PrQZMl_q5GM**
 
 ---
 
