@@ -3,14 +3,14 @@
 
 Bu proje, BIL304 İşletim Sistemleri dersi kapsamında, Contiki-NG işletim sistemi üzerinde RPL (Routing Protocol for Low-Power and Lossy Networks) protokolü kullanılarak kablosuz yazılım güncelleme (OTA) süreçlerinin simülasyonunu ve güvenlik analizini içermektedir.
 
-## 📺 Proje Sunum Videosu
+## Sunum Videosu
 Aşağıdaki link üzerinden Cooja simülasyonunun çalışmasını, ağ paket akışını ve kodların teorik altyapısını içeren Meet toplantısı kaydımızı izleyebilirsiniz:
 
-👉 **[YOUTUBE VİDEO LİNKİNİZİ BURAYA YAPIŞTIRIN]**
+ **[YOUTUBE VİDEO LİNKİNİZİ BURAYA YAPIŞTIRIN]**
 
 ---
 
-## 🛠️ Sistemin Çalışma Mantığı ve Ağ Topolojisi
+## Sistemin Çalışma Mantığı ve Ağ Topolojisi
 
 Simülasyonumuz Cooja ortamında, yerel emüle edilmiş (`cooja-native`) düğümler kullanılarak 16 düğümlü bir topoloji üzerinde koşturulmuştur.
 
@@ -20,7 +20,7 @@ Simülasyonumuz Cooja ortamında, yerel emüle edilmiş (`cooja-native`) düğü
 
 ---
 
-## 🛡️ Alınan Güvenlik Önlemleri ve Bütünlük (Hash) Doğrulaması
+## Alınan Güvenlik Önlemleri ve Bütünlük (Hash) Doğrulaması
 
 Kablosuz ortamda taşınan firmware paketlerinin yolda siber saldırganlar tarafından değiştirilmesini (tamper) veya paket düşmesinden kaynaklı veri bozulmalarını engellemek amacıyla sistemde **CRC32 (Cyclic Redundancy Check) matematiksel özet (hash) algoritması** kullanılmıştır.
 
